@@ -1,0 +1,15 @@
+<paths>
+    <!-- Para archivos en almacenamiento interno -->
+    <files-path name="internal" path="." />
+
+    <!-- Para archivos en almacenamiento externo en Downloads -->
+    <external-path name="external_downloads" path="Download/" />
+
+    <!-- Si lo guardas en getExternalFilesDir() -->
+    <external-files-path name="app_external" path="." />
+
+    <!-- Si lo guardas en cache -->
+    <cache-path name="cache" path="." />
+    <!-- Permite acceso a la carpeta mcc/PDF -->
+    <external-path name="mcc_pdf" path="mcc/PDF/" />
+</paths>
